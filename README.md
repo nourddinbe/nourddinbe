@@ -4,4 +4,9 @@
   </a>
 </p>
 
-<h3 align="center">Design or programming? The&nbsp;answer&nbsp;is&nbsp;yes.</h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/playing.png">
+    <img src="assets/playing.webp" alt="The nourddinbe logo playing a game by jumping on the keyboard" width="600">
+  </picture>
+</p>
